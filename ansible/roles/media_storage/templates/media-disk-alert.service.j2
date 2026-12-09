@@ -1,5 +1,8 @@
 [Unit]
 Description=Mail root when the media disk shows I/O errors or disappears
+# The mount is nofail, so local-fs.target does not wait for it: order on the mount
+# itself, or the boot-time run (Persistent timer) races it and reports "not mounted".
+After={{ media_mount_point | regex_replace('^/', '') | replace('/', '-') }}.mount
 
 [Service]
 Type=oneshot
