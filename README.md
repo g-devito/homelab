@@ -51,7 +51,7 @@ ansible/
 └── roles/
     ├── proxmox_host/   alerting/      common/     storage/     docker/
     ├── traefik/        immich/        seafile/    navidrome/   radicale/
-    ├── jellyfin/       media_storage/ openwebui/  arr_stack/   beszel/
+    ├── jellyfin/       media_storage/ arr_stack/     beszel/
     └── autorestic/
 ```
 
