@@ -17,8 +17,8 @@ OPS_DIR=${OPS_DIR:-$REPO/../homelab-ops}
 PVE=${PVE:-root@192.168.1.218}
 VM_IP=192.168.1.199
 SSH_OPTS=(-i "$HOME/.ssh/gionet" -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR)
-# openwebui is heavy but fits; arr_stack and soularr stay out (the Soulseek account is shared with production).
-TAGS=common,storage,docker,alerting,traefik,seafile,immich,radicale,navidrome,jellyfin,autorestic,beszel,openwebui
+# arr_stack and soularr stay out (the Soulseek account is shared with production).
+TAGS=common,storage,docker,alerting,traefik,seafile,immich,radicale,navidrome,jellyfin,autorestic,beszel
 
 restore=1 keep=0
 for arg in "$@"; do
